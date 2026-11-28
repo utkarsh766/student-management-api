@@ -1,0 +1,6 @@
+# Copy this file to "local.properties" (same folder as pom.xml) and change the values.
+# local.properties is ignored by Git, so your secrets never reach GitHub.
+
+spring.datasource.password=your_mysql_password
+app.jwt.secret=put-a-long-random-text-here-at-least-32-characters
+app.admin.password=choose_a_strong_admin_password
